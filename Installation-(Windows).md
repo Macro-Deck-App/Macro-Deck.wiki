@@ -1,5 +1,3 @@
-# Install Macro Deck 2 on Windows
-
 1. Download and install .NET Desktop Runtime
 
 1. Locate the downloaded file and open it.

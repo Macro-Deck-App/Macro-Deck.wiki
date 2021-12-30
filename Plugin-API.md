@@ -182,7 +182,7 @@ After that you have to create a plugin manifest. Create a .xml file and call it 
 </PluginManifest>
 ```
 
-## Publish the plugin in the package manager
+# Publish the plugin in the package manager
 If you want your plugin to be published in the Macro Deck package manager, you have to follow these steps:
 1. Upload the source code to GitHub. Plugins in the package manager must be open source because of safety reasons.
 2. Add the proper license to your repository

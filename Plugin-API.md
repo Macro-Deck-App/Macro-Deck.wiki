@@ -1,4 +1,3 @@
-# Create plugins using the Macro Deck plugin API
 Macro Deck and it's plugins are written in C# using the .NET Core framework.
 
 ## Creating the project

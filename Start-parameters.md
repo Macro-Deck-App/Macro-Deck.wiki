@@ -3,7 +3,7 @@ You can start Macro Deck with the following parameters:
 | Parameter | Description | Example |
 | ------------- | ------------- | ------------- |
 | --port [Port]  | Overrides the port that is set in the configuration  | --port 8192 | 
-| --show  | Opens the main window automatically after the start of Macro Deck  | --port | 
+| --show  | Opens the main window automatically after the start of Macro Deck  | --show | 
 | --disable-file-logging (in development)  | Disables the file logging to "%Appdata%\Macro Deck\logs"  | --disable-file-logging | 
 | --loglevel [level] (in development)  | Sets the level that should be logged. (1 = Trace, 2 = Info, 3 = Warning, 4 = Error, 100 = Nothing  | --loglevel 1 | 
 

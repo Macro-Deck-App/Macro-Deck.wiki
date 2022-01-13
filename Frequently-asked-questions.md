@@ -1,6 +1,6 @@
 **Q: I'm not able to connect my tablet/smartphone to Macro Deck. What could be the problem?**
 > There can be the following issues:
-> * Your anti virus software or firewall blocks Macro Deck 2.exe (In most cases)
+> * Your anti virus software or firewall blocks Macro Deck 2.exe (In most cases) Take a look here: https://github.com/SuchByte/Macro-Deck/wiki/Allow-Macro-Deck-in-Windows-Firewall
 > * The wrong network adapter is set in the settings
 > * The port is used by another application
 > * Your computer and the device with the client are not in the same network

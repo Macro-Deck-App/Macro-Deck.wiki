@@ -1,8 +1,8 @@
 **Q: I'm not able to connect my tablet/smartphone to Macro Deck. What could be the problem?**
 > There can be the following issues:
+> * Your anti virus software or firewall blocks Macro Deck 2.exe (In most cases)
 > * The wrong network adapter is set in the settings
 > * The port is used by another application
-> * Your anti virus software or firewall blocks Macro Deck.exe or the configured port (default 8191)
 > * Your computer and the device with the client are not in the same network
 
 **Q: Can I convert from Macro Deck 1 to Macro Deck 2?**

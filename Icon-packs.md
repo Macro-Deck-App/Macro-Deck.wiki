@@ -1,1 +1,0 @@
-Hii, I made an icon pack for all the FFXIV classes. https://drive.google.com/file/d/1MifRcxtUIexyq8VOv3wykF2_P_18YI6B/view?usp=sharing

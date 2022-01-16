@@ -5,5 +5,8 @@
 > * The port is used by another application
 > * Your computer and the device with the client are not in the same network
 
+**Q: I'm not able to install/open Macro Deck**
+> This can happen if you're using a 3rd party anti virus software because Macro Deck is relatively unknown and not signed with a expensive certificate. Try to disable it temporarily or add Macro Deck to its whitelist. Because Macro Deck is open source, you can rest assured that it contains no malicious code.
+
 **Q: Can I convert from Macro Deck 1 to Macro Deck 2?**
 > Due to a rewrite of the entire code of Macro Deck which works entirely different now, it's not possible to convert to Macro Deck 2. Maybe there will be a software to convert to Macro Deck 2 in the future but it's not possible yet.

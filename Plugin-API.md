@@ -1,5 +1,8 @@
 Macro Deck and it's plugins are written in C# using the .NET Core framework.
 
+## Before you start
+1. Go to "%Appdata%\Macro Deck\plugins" and create a folder with the following naming scheme: "YourName.YourPluginName"
+
 ## Creating the project
 1. Start by creating a new class library. Important: you need to use .NET Core 3.1 for this, not .NET Framework!
 2. Import "Macro Deck 2.dll", which can be found in the installation directory, as a reference to the project.
@@ -168,6 +171,15 @@ Example:
 
 ```c#
 SuchByte.MacroDeck.Variables.VariableManager.SetValue(string name, object value, VariableType type, IMacroDeckPlugin plugin, bool save = true); // if your variable changes often, set save to false
+```
+
+## Using the built in logger
+You can log things with the built in MacroDeckLogger
+```c#
+MacroDeckLogger.Trace(MacroDeckPlugin plugin, string message); // Log a trace (loglevel 1)
+MacroDeckLogger.Info(MacroDeckPlugin plugin, string message); // Log something that can be useful (loglevel 2)
+MacroDeckLogger.Warning(MacroDeckPlugin plugin, string message); // Log warnings (loglevel 3)
+MacroDeckLogger.Error(MacroDeckPlugin plugin, string message); // Log errors (loglevel 4)
 ```
 
 ## Compiling and adding the manifest

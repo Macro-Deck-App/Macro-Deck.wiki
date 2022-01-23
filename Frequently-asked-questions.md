@@ -4,6 +4,7 @@
 > * The wrong network adapter is set in the settings
 > * The port is used by another application
 > * Your computer and the device with the client are not in the same network
+> * Also a restart of your computer can help sometimes
 
 **Q: I'm not able to install/open Macro Deck**
 > This can happen if you're using a 3rd party anti virus software because Macro Deck is relatively unknown and not signed with a expensive certificate. Try to disable it temporarily or add Macro Deck to its whitelist. Because Macro Deck is open source, you can rest assured that it contains no malicious code.

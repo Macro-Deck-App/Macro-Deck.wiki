@@ -11,3 +11,7 @@
 
 **Q: Can I convert from Macro Deck 1 to Macro Deck 2?**
 > Due to a rewrite of the entire code of Macro Deck which works entirely different now, it's not possible to convert to Macro Deck 2. Maybe there will be a software to convert to Macro Deck 2 in the future but it's not possible yet.
+
+**Q: What are variables and how can I use them?**
+> States, numbers and text can be stored in variables in Macro Deck 2.
+You'll find more details here: https://github.com/SuchByte/Macro-Deck/wiki/Variables

@@ -1,4 +1,4 @@
-Variables are really powerful in Macro Deck 2!
+States, numbers and text can be stored in variables
 
 But you have to distinguish between:
 - User created variables (can be edited by the user)

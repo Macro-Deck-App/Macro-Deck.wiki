@@ -4,6 +4,7 @@
 > * The wrong network adapter is set in the settings
 > * The port is used by another application
 > * Your computer and the device with the client are not in the same network
+> * If you're using VPN services, disable them
 > * Also a restart of your computer can help sometimes
 
 **Q: I'm not able to install/open Macro Deck**

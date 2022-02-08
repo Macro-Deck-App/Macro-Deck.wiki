@@ -6,6 +6,8 @@
 > * Your computer and the device with the client are not in the same network
 > * If you're using VPN services, disable them
 > * Also a restart of your computer can help sometimes
+> * If you're using a 5GHz Wi-Fi connection, try to switch to 2,4GHz temporarily
+> * Some routers block the communication between Ethernet and Wi-Fi. Check your router settings. Look for SSID isolation or AP isolation and disable it.
 
 **Q: I'm not able to install/open Macro Deck**
 > This can happen if you're using a 3rd party anti virus software because Macro Deck is relatively unknown and not signed with a expensive certificate. Try to disable it temporarily or add Macro Deck to its whitelist. Because Macro Deck is open source, you can rest assured that it contains no malicious code.

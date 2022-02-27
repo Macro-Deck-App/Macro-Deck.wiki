@@ -19,16 +19,9 @@ using System.Reflection;
 ```
 
 ## Creating the main class
-You may have to install the latest version of System.Drawing.Common from NuGet
 ```c#
 public class Main : MacroDeckPlugin
-{
-  // A short description what the plugin can do
-  public override string Description => "Example plugin";
-  
-  // You can add a image from your resources here
-  public override Image Icon => Properties.Resources.ExampleIcon; 
-  
+{  
   // Optional; If your plugin can be configured, set to "true". It'll make the "Configure" button appear in the package manager.
   public override bool CanConfigure => true; 
 
@@ -183,12 +176,20 @@ MacroDeckLogger.Error(MacroDeckPlugin plugin, string message); // Log errors (lo
 ```
 
 ## Compiling and adding the manifest
-Compile your plugin and copy the output .dll file into "%Appdata%\Macro Deck\plugins\YOUR_NAME.YOUR_PLUGINNAME\"
-After that you have to create a plugin manifest. Create a .xml file and call it "Plugin.xml" and place it in the same directory.
+1. Create a folder in `%Appdata%\Macro Deck\plugins` called like the standard namespace of your plugin.
+2. Compile your plugin and copy the output .dll file into `%Appdata%\Macro Deck\plugins\STANDARD_NAMESPACE\`
+3. After that you have to create a plugin manifest. Create a .xml file, called `Plugin.xml` and place it in the same directory.
 ```xml
 <?xml version="1.0"?>
 <PluginManifest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <PackageId>STANDARD_NAMESPACE</PackageId>
   <Author>YOUR_NAME</Author>
   <MainFile>YOUR_PLUGIN.dll</MainFile>
 </PluginManifest>
 ```
+
+## Requirements for the plugin icon
+- The icon must be in the PNG format
+- The icon size must be 64x64px
+- The filename of the icon must be `Plugin.png`
+- To test it locally, copy the icon file into `%Appdata%\Macro Deck\plugins\STANDARD_NAMESPACE\`

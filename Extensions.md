@@ -13,8 +13,10 @@ Icon packs are adding icons to Macro Deck
 ## Install Extensions:
 Extensions are supported in Macro Deck 2.9.0 and above.
 
-1. ### Go to the Extension Manager:
+1. Go to the Extension Manager:
+
 ![Screenshot_1](https://user-images.githubusercontent.com/45011179/158881578-6a5ec0c9-1823-4cf7-a537-e265a1062cf1.png)
 
-2. ### Click on "Online"
+2. Click on "Online"
+
 ![Screenshot_2](https://user-images.githubusercontent.com/45011179/158881691-0ea1692c-3c66-45f8-8310-d75873967b65.png)

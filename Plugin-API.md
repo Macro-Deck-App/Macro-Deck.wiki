@@ -1,14 +1,15 @@
 Macro Deck and it's plugins are written in C# using the .NET Core framework.
 
 ## Before you start
-1. Go to "%Appdata%\Macro Deck\plugins" and create a folder with the following naming scheme: "YourName.YourPluginName"
+1. Go to "%Appdata%\Macro Deck\plugins" and create a folder with the standard name space you are planning to use as name. Use following naming scheme: "YourName.YourPluginName"
 
 ## Creating the project
 1. Start by creating a new class library. Important: you need to use .NET Core 3.1 for this, not .NET Framework!
 2. Import "Macro Deck 2.dll", which can be found in the installation directory, as a reference to the project.
 3. Go into the properties of your project and set the name and the version of the plugin in the package category.
-4. Make sure you add `<UseWindowsForms>true</UseWindowsForms>` to `<PropertyGroup>` in your project's configuration.
-5. Now you can start with the main class :)
+4. Change the standard name space. Use following naming scheme: "YourName.YourPluginName"
+5. Make sure you add `<UseWindowsForms>true</UseWindowsForms>` to `<PropertyGroup>` in your project's configuration.
+6. Now you can start with the main class
 
 ## Import the required references
 ```c#

@@ -1,4 +1,5 @@
 It's possible to control Macro Deck using the Stream Deck
+![funktionsgrafik](https://user-images.githubusercontent.com/45011179/176680673-d44da039-5e14-4cbe-82e3-7efe03daa26a.png)
 
 ### Prerequisites
 - The official Stream Deck software must be closed or uninstalled

@@ -1,3 +1,6 @@
+**Q: Why does Macro Deck start in "safe mode"?**
+> Macro Deck starts in safe mode if a plugin failes to start to protect the profiles from corruption. Sometimes outdated plugins fail to load because there are missing api's. You can try to update the plugin in the extension store but if the plugin is no longer maintained by the author, you need to delete it. Just open `%appdata%\Macro Deck\plugins` in the Windows Explorer and delete the folder with the plugin that is causing safe mode. **WARNING**: any the plugin's actions will be also deleted irreversible from the buttons.
+
 **Q: I'm not able to connect my tablet/smartphone to Macro Deck. What could be the problem?**
 > There can be the following issues:
 > * Your anti virus software or firewall blocks Macro Deck 2.exe (In most cases) Take a look here: https://github.com/SuchByte/Macro-Deck/wiki/Allow-Macro-Deck-in-Windows-Firewall
